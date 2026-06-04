@@ -29,13 +29,13 @@
     "plugins": [
       "expo-router",
       [
-        "expo-build-properties",
-        {
-          "ios": {
-            "buildReactNativeFromSource": true,
-            "useHermesV1": true
-          }
-        }
+        "expo-build-properties"
+        // {
+        //   "ios": {
+        //     "buildReactNativeFromSource": true,
+        //     "useHermesV1": true
+        //   }
+        // }
       ],
       [
         "expo-splash-screen",
